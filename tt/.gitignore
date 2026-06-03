@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Local data and trained model artifacts
+Fake.csv
+True.csv
+models/
+*.joblib
+*.pkl
+*.pt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment and editor files
+.env
+.env.*
+.vscode/
+.idea/
+
+# Logs and OS files
+*.log
+Thumbs.db
+.DS_Store
